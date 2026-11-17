@@ -6,7 +6,7 @@ A REST API for creating and managing shortened URLs, built with Flask, Peewee OR
 ┌─────────┐     HTTP      ┌───────────┐     Peewee ORM     ┌────────────┐
 │ Client  │ ────────────▶ │   Flask   │ ─────────────────▶ │ PostgreSQL │
 │ (curl/  │ ◀──────────── │    App    │ ◀───────────────── │            │
-│ browser)│   JSON/302    └───────────┘                     └────────────┘
+│ browser)│   JSON/302    └───────────┘                    └────────────┘
 │
 │ logs to
 ▼
