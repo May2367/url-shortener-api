@@ -24,9 +24,6 @@ stdout (JSON)
 - PostgreSQL running locally
 - uv (Python package manager)
 
-Install uv:
-```bash
-curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
 ## Setup
