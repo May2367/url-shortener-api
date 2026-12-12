@@ -11,6 +11,7 @@ A REST API for creating and managing shortened URLs, built with Flask, Peewee OR
 │ logs to
 ▼
 stdout (JSON)
+
 **Components:**
 - **Client** — anything making HTTP requests (browser, curl, another service)
 - **Flask** — receives requests, runs route logic, returns JSON responses
