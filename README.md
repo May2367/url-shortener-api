@@ -29,26 +29,19 @@ stdout (JSON)
 
 ## Setup
 ```bash
-1. Clone the repo
-git clone https://github.com/May2367/MLH-Production-Engineering-Hackathon-2026.git
-cd MLH-Production-Engineering-Hackathon-2026
-
-2. Install dependencies
-uv sync
-
-3. Start PostgreSQL
+1. Start PostgreSQL
 sudo service postgresql start
 
-4. Create the database
+2. Create the database
 sudo -u postgres createdb hackathon_db
 
-5. Configure environment
+3. Configure environment
 cp .env.example .env
 
-6. Load seed data
+4. Load seed data
 uv run load_data.py
 
-7. Start the server
+5. Start the server
 uv run run.py
 ```
 
